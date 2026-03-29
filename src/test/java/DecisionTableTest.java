@@ -10,7 +10,7 @@ public class DecisionTableTest {
     @Test
     @DisplayName("R1: Trẻ em, Thời gian < 1 -> Dữ liệu lỗi")
     void testR1() {
-        assertEquals("Dữ liệu không hợp lệ", m.checkUsage(10, 0)); //
+        assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(10, 0)); //
     }
 
     @Test
@@ -34,13 +34,13 @@ public class DecisionTableTest {
     @Test
     @DisplayName("R5: Trẻ em, T > 1440 -> Dữ liệu lỗi")
     void testR5() {
-        assertEquals("Dữ liệu không hợp lệ", m.checkUsage(10, 1441)); //
+        assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(10, 1441)); //
     }
 
     @Test
     @DisplayName("R6: Người lớn, T < 1 -> Dữ liệu lỗi")
     void testR6() {
-        assertEquals("Dữ liệu không hợp lệ", m.checkUsage(25, 0)); //
+        assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(25, 0)); //
     }
 
     @Test
@@ -64,6 +64,6 @@ public class DecisionTableTest {
     @Test
     @DisplayName("R10: Người lớn, T > 1440 -> Dữ liệu lỗi")
     void testR10() {
-        assertEquals("Dữ liệu không hợp lệ", m.checkUsage(25, 1441)); //
+        assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(25, 1441)); //
     }
 }

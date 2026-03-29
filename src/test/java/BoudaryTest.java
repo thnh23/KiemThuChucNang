@@ -7,7 +7,7 @@ public class BoudaryTest {
     Main m = new Main();
 
     //Trường hợp Nhóm Trẻ em (Age < 18)
-    @Test void testTC1() { assertEquals("Dữ liệu không hợp lệ", m.checkUsage(10, 0)); }
+    @Test void testTC1() { assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(10, 0)); }
     @Test void testTC2() { assertEquals("An toàn", m.checkUsage(10, 1)); }
     @Test void testTC3() { assertEquals("An toàn", m.checkUsage(10, 2)); }
     @Test void testTC4() { assertEquals("An toàn", m.checkUsage(10, 59)); }
@@ -27,13 +27,13 @@ public class BoudaryTest {
     @Test void testTC16() { assertEquals("Yêu cầu nghỉ ngơi 15 phút", m.checkUsage(40, 181)); }
     @Test void testTC17() { assertEquals("Yêu cầu nghỉ ngơi 15 phút", m.checkUsage(40, 1439)); }
     @Test void testTC18() { assertEquals("Yêu cầu nghỉ ngơi 15 phút", m.checkUsage(40, 1440)); }
-    @Test void testTC19() { assertEquals("Dữ liệu không hợp lệ", m.checkUsage(40, 1441)); }
+    @Test void testTC19() { assertEquals("Dữ liệu thời gian sử dụng không hợp lệ", m.checkUsage(40, 1441)); }
 
     // Trường hợp Kiểm thử biên của biến Age (Miền [5, 100])
-    @Test void testTC20() { assertEquals("Dữ liệu không hợp lệ", m.checkUsage(4, 30)); }
+    @Test void testTC20() { assertEquals("Dữ liệu tuổi không hợp lệ", m.checkUsage(4, 30)); }
     @Test void testTC21() { assertEquals("An toàn", m.checkUsage(5, 30)); }
     @Test void testTC22() { assertEquals("An toàn", m.checkUsage(6, 30)); }
     @Test void testTC23() { assertEquals("An toàn",m.checkUsage(99, 30)); }
     @Test void testTC24() { assertEquals("An toàn", m.checkUsage(100, 30)); }
-    @Test void testTC25() { assertEquals("Dữ liệu không hợp lệ",m.checkUsage(101, 30)); }
+    @Test void testTC25() { assertEquals("Dữ liệu tuổi không hợp lệ",m.checkUsage(101, 30)); }
 }
