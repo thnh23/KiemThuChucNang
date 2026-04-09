@@ -3,7 +3,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class AllUsesCoverage {
+public class AllUsesCoverageTest {
     Main checker = new Main();
 
     @Test
